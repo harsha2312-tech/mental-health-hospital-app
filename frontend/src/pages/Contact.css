@@ -1,0 +1,17 @@
+.contact-bg {
+  height: 100vh;
+  background-image: url("https://img.freepik.com/free-photo/modern-hospital-building_1127-3423.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-box {
+  background: rgba(255,255,255,0.85);
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,35 @@
+.app-bg {
+  height: 100vh;
+  background-image: url("https://img.freepik.com/free-photo/hospital-interior-blur_1127-2800.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  width: 350px;
+  background: rgba(255,255,255,0.85);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+.form-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 1px solid rgb(150, 150, 150);
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  background: #0277bd;
+  color: white;
+  border-radius: 10px;
+}

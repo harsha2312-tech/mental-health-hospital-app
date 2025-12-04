@@ -1,0 +1,26 @@
+.home-bg {
+  height: calc(100vh - 70px);
+  background: linear-gradient(to bottom right, #cce7ff, #bbdefb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-card {
+  width: 500px;
+  padding: 35px;
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.chat-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 17px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 20px;
+  border: none;
+}
